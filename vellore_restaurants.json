@@ -1,0 +1,1362 @@
+{
+  "city": "Vellore",
+  "source": "Google Places (live data, June 2026)",
+  "note": "Ratings, locations, phones and hours are real. price_for_two_approx is an estimate band. popular_items come from customer reviews. The menu array is empty - fill it with item-level prices: {\"item\": \"Chicken Biryani\", \"price\": 180, \"category\": \"Biryani\"}",
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Zaitoon Restaurant",
+      "area": "Katpadi / Near VIT",
+      "address": "Selvam Square, Tiruvalam Rd, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96809,
+      "longitude": 79.15037,
+      "google_rating": 4.8,
+      "rating_count": 11435,
+      "cuisine": [
+        "Arabian",
+        "Chinese",
+        "North Indian"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 90871 11211",
+      "hours": "11:00 AM - 11:30 PM",
+      "popular_items": [
+        "Chicken BBQ Mandi",
+        "Mutton Biryani",
+        "Mushroom Manchurian",
+        "Manchow Soup"
+      ],
+      "menu": []
+    },
+    {
+      "id": 2,
+      "name": "One Food World",
+      "area": "Inside VIT Campus",
+      "address": "Gorbachev Rd, VIT University, Vellore, Tamil Nadu",
+      "latitude": 12.97268,
+      "longitude": 79.15695,
+      "google_rating": 4.7,
+      "rating_count": 354,
+      "cuisine": [
+        "Fast Food",
+        "Continental"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": None,
+      "hours": "10:00 AM - 9:00 PM",
+      "popular_items": [
+        "Cheese Nachos",
+        "Fries",
+        "Birthday Cakes",
+        "Pasta"
+      ],
+      "menu": []
+    },
+    {
+      "id": 3,
+      "name": "Salt and Pepper",
+      "area": "Near VIT (3rd Gate)",
+      "address": "VIT Guest House, Vaibhav Nagar, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96702,
+      "longitude": 79.15956,
+      "google_rating": 4.3,
+      "rating_count": 148,
+      "cuisine": [
+        "Kerala",
+        "BBQ",
+        "South Indian"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 97462 94153",
+      "hours": "8:00 AM - 11:00 PM",
+      "popular_items": [
+        "Al Faham",
+        "Appam with Chicken Roast",
+        "Kerala Parotta",
+        "Chicken Biryani"
+      ],
+      "menu": []
+    },
+    {
+      "id": 4,
+      "name": "Limra Students Restaurant",
+      "area": "Near VIT",
+      "address": "VIT University area, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96901,
+      "longitude": 79.15383,
+      "google_rating": 4.2,
+      "rating_count": 761,
+      "cuisine": [
+        "Fast Food",
+        "Rolls",
+        "Chinese"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 99447 98518",
+      "hours": "11:30 AM - 10:00 PM",
+      "popular_items": [
+        "Chicken Roll with Mayo",
+        "Chicken Cheese Burger",
+        "Chicken Pasta",
+        "Egg Fried Rice"
+      ],
+      "menu": []
+    },
+    {
+      "id": 5,
+      "name": "Andhra Spice Restaurant",
+      "area": "Near VIT",
+      "address": "VIT Rd, Vaibhav Nagar, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96752,
+      "longitude": 79.15573,
+      "google_rating": 3.9,
+      "rating_count": 1686,
+      "cuisine": [
+        "Andhra",
+        "South Indian",
+        "Biryani"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 81222 89998",
+      "hours": "11:00 AM - 10:00 PM",
+      "popular_items": [
+        "Andhra Special Chicken Biryani",
+        "Tandoori Biryani",
+        "Spicy Meals"
+      ],
+      "menu": []
+    },
+    {
+      "id": 6,
+      "name": "Katpadi Kitchen",
+      "area": "Opp. VIT",
+      "address": "3rd Street, Vaibhav Nagar, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96753,
+      "longitude": 79.15722,
+      "google_rating": 4.4,
+      "rating_count": 61,
+      "cuisine": [
+        "North Indian"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 88072 24641",
+      "hours": "11:00 AM - 10:00 PM",
+      "popular_items": [
+        "North Indian Thali",
+        "Paneer Gravies",
+        "Rotis"
+      ],
+      "menu": []
+    },
+    {
+      "id": 7,
+      "name": "Masaledaar Dhaba",
+      "area": "VIT Road",
+      "address": "Ashokan Plaza, VIT Rd, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96807,
+      "longitude": 79.14928,
+      "google_rating": 4.7,
+      "rating_count": 278,
+      "cuisine": [
+        "North Indian",
+        "Dhaba",
+        "Vegetarian"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 95972 96611",
+      "hours": "11:30 AM - 3:30 PM, 7:00 - 11:30 PM",
+      "popular_items": [
+        "Rumali Roti",
+        "Chilli Paneer",
+        "Malai Broccoli",
+        "Dal Makhani Thali"
+      ],
+      "menu": []
+    },
+    {
+      "id": 8,
+      "name": "Cafe Laylat",
+      "area": "VIT Road",
+      "address": "Opp. INOX Theatre, VIT Rd, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96751,
+      "longitude": 79.15036,
+      "google_rating": 4.7,
+      "rating_count": 75,
+      "cuisine": [
+        "Cafe",
+        "Burgers",
+        "Fried Chicken"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 73388 29027",
+      "hours": "11:00 AM - 10:30 PM",
+      "popular_items": [
+        "Chicken Burger (Rs.49)",
+        "Chicken Strips",
+        "Chicken Wings"
+      ],
+      "menu": []
+    },
+    {
+      "id": 9,
+      "name": "Arcadia Speciality Coffee House",
+      "area": "Near VIT",
+      "address": "Rajaram Building, Chennai Salai, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96776,
+      "longitude": 79.15079,
+      "google_rating": 4.8,
+      "rating_count": 28,
+      "cuisine": [
+        "Cafe",
+        "Coffee",
+        "Bakery"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 82485 39578",
+      "hours": "10:00 AM - 10:00 PM",
+      "popular_items": [
+        "Cold Latte",
+        "Cafe Mocha",
+        "Brownies"
+      ],
+      "menu": []
+    },
+    {
+      "id": 10,
+      "name": "Zan Cafe",
+      "area": "Near VIT",
+      "address": "Katpadi to Chennai Salai, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96822,
+      "longitude": 79.15361,
+      "google_rating": 4.5,
+      "rating_count": 62,
+      "cuisine": [
+        "Cafe",
+        "Pizza",
+        "Pasta"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 97870 02700",
+      "hours": "10:00 AM - 10:30 PM",
+      "popular_items": [
+        "Tandoori Paneer Pizza",
+        "Chicken Cheese Pasta",
+        "Fries"
+      ],
+      "menu": []
+    },
+    {
+      "id": 11,
+      "name": "Uncle Peter's Pancakes",
+      "area": "VIT Road",
+      "address": "VIT Rd, Selvam Nagar, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96808,
+      "longitude": 79.15002,
+      "google_rating": 4.6,
+      "rating_count": 271,
+      "cuisine": [
+        "Desserts",
+        "Pancakes",
+        "Cafe"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": None,
+      "hours": "11:00 AM - 11:00 PM",
+      "popular_items": [
+        "Blueberry Cream Pancake",
+        "Chocolate Pancakes"
+      ],
+      "menu": []
+    },
+    {
+      "id": 12,
+      "name": "Village Spice",
+      "area": "Old Katpadi",
+      "address": "Vellore-Chennai Rd, Old Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96881,
+      "longitude": 79.14501,
+      "google_rating": 4.9,
+      "rating_count": 14,
+      "cuisine": [
+        "South Indian",
+        "Vegetarian",
+        "Traditional"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 97891 23555",
+      "hours": "6:00 PM - 11:00 PM (Sun closed)",
+      "popular_items": [
+        "Traditional Veg Dishes",
+        "Dosa Varieties"
+      ],
+      "menu": []
+    },
+    {
+      "id": 13,
+      "name": "Hotel Aryaas Katpadi",
+      "area": "Katpadi",
+      "address": "Vellore-Chittoor Rd, Chenguttai, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.98536,
+      "longitude": 79.13504,
+      "google_rating": 4.1,
+      "rating_count": 255,
+      "cuisine": [
+        "South Indian",
+        "Vegetarian"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 88075 62997",
+      "hours": "6:00 AM - 10:30 PM",
+      "popular_items": [
+        "Sambar Idly",
+        "Parotta",
+        "Dosa on Banana Leaf"
+      ],
+      "menu": []
+    },
+    {
+      "id": 14,
+      "name": "Thambi Biryani",
+      "area": "Katpadi",
+      "address": "Vellore-Chennai Rd, Bharathi Nagar, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96243,
+      "longitude": 79.13747,
+      "google_rating": 3.8,
+      "rating_count": 571,
+      "cuisine": [
+        "Biryani",
+        "South Indian"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 90878 90143",
+      "hours": "11:00 AM - 11:00 PM",
+      "popular_items": [
+        "Mutton Biryani",
+        "Grilled Chicken Half",
+        "Mutton Kushka",
+        "Veg Biryani"
+      ],
+      "menu": []
+    },
+    {
+      "id": 15,
+      "name": "Alakar Restaurant",
+      "area": "Katpadi",
+      "address": "Bharathi Nagar, Katpadi, Vellore, Tamil Nadu",
+      "latitude": 12.96069,
+      "longitude": 79.13697,
+      "google_rating": 3.7,
+      "rating_count": 2254,
+      "cuisine": [
+        "South Indian",
+        "Vegetarian",
+        "Tiffin"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": None,
+      "hours": "7:00 AM - 10:00 PM",
+      "popular_items": [
+        "Idly Vada",
+        "Ghee Roast",
+        "Podi Idli",
+        "Filter Coffee"
+      ],
+      "menu": []
+    },
+    {
+      "id": 16,
+      "name": "Diya Coffee House",
+      "area": "Katpadi Junction",
+      "address": "Madurai Mudaliar St, near Katpadi Railway Station, Vellore, Tamil Nadu",
+      "latitude": 12.97137,
+      "longitude": 79.14066,
+      "google_rating": 5.0,
+      "rating_count": 12,
+      "cuisine": [
+        "Cafe",
+        "Snacks"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 76049 31078",
+      "hours": "6:00 AM - 9:00 PM (Sun closed)",
+      "popular_items": [
+        "Coffee",
+        "Chicken Samosa",
+        "Evening Bajjis",
+        "Momos"
+      ],
+      "menu": []
+    },
+    {
+      "id": 17,
+      "name": "Alankar's Virundhu",
+      "area": "Gandhi Nagar",
+      "address": "57 Katpadi Rd, Thiru Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.95373,
+      "longitude": 79.13688,
+      "google_rating": 4.8,
+      "rating_count": 2899,
+      "cuisine": [
+        "Chettinad",
+        "Non-Veg",
+        "Seafood"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 86680 99895",
+      "hours": "11:30 AM - 10:30 PM",
+      "popular_items": [
+        "Fish Fry",
+        "Chicken Tandoori",
+        "Kola Mutton Urundai",
+        "Prawn Fry",
+        "Mushroom Pepper Fry"
+      ],
+      "menu": []
+    },
+    {
+      "id": 18,
+      "name": "Amirtha Fine Dining",
+      "area": "Gandhi Nagar",
+      "address": "Katpadi-Vellore Rd, Gandhi Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.95089,
+      "longitude": 79.13675,
+      "google_rating": 4.5,
+      "rating_count": 4081,
+      "cuisine": [
+        "Vegetarian",
+        "South Indian",
+        "North Indian"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 90471 39999",
+      "hours": "7:00 AM - 10:00 PM",
+      "popular_items": [
+        "Veg Meals with Chapati",
+        "Jaggery Payasam",
+        "South Indian Tiffin"
+      ],
+      "menu": []
+    },
+    {
+      "id": 19,
+      "name": "The Vellore Kitchen - Gandhi Nagar",
+      "area": "Gandhi Nagar",
+      "address": "1st East Main Rd, Gandhi Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.94988,
+      "longitude": 79.1374,
+      "google_rating": 4.0,
+      "rating_count": 2883,
+      "cuisine": [
+        "South Indian",
+        "Biryani",
+        "Multi-cuisine"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 70920 23331",
+      "hours": "6:30 AM - 10:30 PM",
+      "popular_items": [
+        "Bullet Rice Biryani",
+        "Pepper Chicken",
+        "Plain Dosa (Rs.75)"
+      ],
+      "menu": []
+    },
+    {
+      "id": 20,
+      "name": "Signature by Darling",
+      "area": "Gandhi Nagar",
+      "address": "Katpadi-Vellore Rd, Gandhi Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.95107,
+      "longitude": 79.1369,
+      "google_rating": 4.6,
+      "rating_count": 1628,
+      "cuisine": [
+        "Multi-cuisine",
+        "Seafood",
+        "Kerala"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.600-1200 for two",
+      "phone": "+91 97874 07777",
+      "hours": "11:30 AM - 10:25 PM",
+      "popular_items": [
+        "Thalassery Chicken Biryani",
+        "Fish Fry",
+        "Prawns",
+        "Mutton Gravy"
+      ],
+      "menu": []
+    },
+    {
+      "id": 21,
+      "name": "Hundreds Heritage",
+      "area": "Gandhi Nagar",
+      "address": "14th East Cross Rd, Gandhi Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.95039,
+      "longitude": 79.1391,
+      "google_rating": 4.1,
+      "rating_count": 4678,
+      "cuisine": [
+        "Multi-cuisine",
+        "North Indian",
+        "Continental"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.600-1200 for two",
+      "phone": "+91 96550 57100",
+      "hours": "12:00 - 3:30 PM, 7:30 - 10:30 PM",
+      "popular_items": [
+        "Garlic Naan",
+        "Rogan Josh",
+        "Thalassery Biryani"
+      ],
+      "menu": []
+    },
+    {
+      "id": 22,
+      "name": "Hangout Cafe",
+      "area": "Gandhi Nagar",
+      "address": "17th East Cross Rd, Gandhi Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.95683,
+      "longitude": 79.14507,
+      "google_rating": 4.4,
+      "rating_count": 290,
+      "cuisine": [
+        "Cafe",
+        "Pasta",
+        "Burgers"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 79041 45035",
+      "hours": "10:00 AM - 9:00 PM",
+      "popular_items": [
+        "White Sauce Pasta",
+        "Burgers",
+        "Rolls"
+      ],
+      "menu": []
+    },
+    {
+      "id": 23,
+      "name": "The Vellore Kitchen - Green Circle",
+      "area": "New Bus Stand / Green Circle",
+      "address": "NH 46 Service Rd, Thottapalayam, Vellore, Tamil Nadu",
+      "latitude": 12.93151,
+      "longitude": 79.13627,
+      "google_rating": 4.0,
+      "rating_count": 17934,
+      "cuisine": [
+        "South Indian",
+        "Biryani",
+        "Multi-cuisine"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 89405 89405",
+      "hours": "6:30 AM - 10:30 PM",
+      "popular_items": [
+        "Egg Veechi Parotta with Goat Paya",
+        "Kothu Parotta",
+        "Bun Parotta",
+        "Tandoori Chicken"
+      ],
+      "menu": []
+    },
+    {
+      "id": 24,
+      "name": "Darling Namma Veedu",
+      "area": "New Bus Stand / Green Circle",
+      "address": "New Katpadi Rd, Green Circle, Vellore, Tamil Nadu",
+      "latitude": 12.93162,
+      "longitude": 79.13774,
+      "google_rating": 4.0,
+      "rating_count": 3796,
+      "cuisine": [
+        "South Indian",
+        "Chettinad"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 98403 08888",
+      "hours": "7:00 AM - 10:00 PM",
+      "popular_items": [
+        "Chettinad Chicken",
+        "Mutton Kola",
+        "Kothu Parotta",
+        "Soups"
+      ],
+      "menu": []
+    },
+    {
+      "id": 25,
+      "name": "Saravana Bhavan",
+      "area": "Opp. New Bus Stand",
+      "address": "Katpadi-Vellore Rd, Thottapalayam, Vellore, Tamil Nadu",
+      "latitude": 12.93389,
+      "longitude": 79.13898,
+      "google_rating": 3.6,
+      "rating_count": 6623,
+      "cuisine": [
+        "South Indian",
+        "Vegetarian"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 77089 67755",
+      "hours": "7:00 AM - 11:00 PM",
+      "popular_items": [
+        "Dosa",
+        "Idli",
+        "Sambar",
+        "Filter Coffee"
+      ],
+      "menu": []
+    },
+    {
+      "id": 26,
+      "name": "Porshae - Hotel Benzz Park",
+      "area": "Near New Bus Stand / CMC",
+      "address": "Dharmaraja Kovil St, Thottapalayam, Vellore, Tamil Nadu",
+      "latitude": 12.92887,
+      "longitude": 79.13355,
+      "google_rating": 4.5,
+      "rating_count": 386,
+      "cuisine": [
+        "Multi-cuisine",
+        "Buffet"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.600-1200 for two",
+      "phone": "+91 416 663 3555",
+      "hours": "Open 24 hours",
+      "popular_items": [
+        "Buffet",
+        "Mutton Biryani",
+        "Chicken 65"
+      ],
+      "menu": []
+    },
+    {
+      "id": 27,
+      "name": "RBG - Park Inn by Radisson",
+      "area": "Near Green Circle",
+      "address": "Katpadi Rd, Thottapalayam, Vellore, Tamil Nadu",
+      "latitude": 12.93222,
+      "longitude": 79.13666,
+      "google_rating": 4.8,
+      "rating_count": 170,
+      "cuisine": [
+        "Multi-cuisine",
+        "Buffet",
+        "Hotel Dining"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.600-1200 for two",
+      "phone": "+91 416 350 4444",
+      "hours": "Open 24 hours",
+      "popular_items": [
+        "Buffet",
+        "Malai Cheese Broccoli",
+        "Manchow Soup",
+        "Veg Biryani"
+      ],
+      "menu": []
+    },
+    {
+      "id": 28,
+      "name": "Yaa Mohaideen Biriyani",
+      "area": "Green Circle",
+      "address": "Service Road, Green Circle, Vellore, Tamil Nadu",
+      "latitude": 12.9329,
+      "longitude": 79.1389,
+      "google_rating": 4.6,
+      "rating_count": 3847,
+      "cuisine": [
+        "Biryani",
+        "Non-Veg"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 74491 19922",
+      "hours": "11:00 AM - 10:45 PM",
+      "popular_items": [
+        "Chicken Biryani",
+        "Mutton Biryani",
+        "Mayo Chicken",
+        "Vanjaram Fish Fry"
+      ],
+      "menu": []
+    },
+    {
+      "id": 29,
+      "name": "Khalids Biriyani",
+      "area": "Green Circle",
+      "address": "Samuel Nagar, Thottapalayam, Vellore, Tamil Nadu",
+      "latitude": 12.93328,
+      "longitude": 79.14019,
+      "google_rating": 4.2,
+      "rating_count": 489,
+      "cuisine": [
+        "Biryani",
+        "BBQ"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": None,
+      "hours": "11:00 AM - 9:30 PM",
+      "popular_items": [
+        "Mutton Biryani",
+        "Chicken 65 Biryani",
+        "Special Pepper BBQ",
+        "Bread Halwa"
+      ],
+      "menu": []
+    },
+    {
+      "id": 30,
+      "name": "Earth Plate",
+      "area": "Opp. CMC Hospital",
+      "address": "144 Arcot Rd, Thottapalayam, Vellore, Tamil Nadu",
+      "latitude": 12.92462,
+      "longitude": 79.13818,
+      "google_rating": 3.9,
+      "rating_count": 2031,
+      "cuisine": [
+        "Chinese",
+        "Sizzlers",
+        "Rooftop"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.600-1200 for two",
+      "phone": "+91 416 221 5073",
+      "hours": "12:00 - 3:30 PM, 7:00 - 10:30 PM",
+      "popular_items": [
+        "Sizzlers",
+        "Malai Chicken",
+        "Fried Rice"
+      ],
+      "menu": []
+    },
+    {
+      "id": 31,
+      "name": "Al-Zaman Multi Cuisine",
+      "area": "CMC OPD Gate",
+      "address": "73 Arcot Rd, Beripettai, Vellore, Tamil Nadu",
+      "latitude": 12.92401,
+      "longitude": 79.13574,
+      "google_rating": 4.0,
+      "rating_count": 52,
+      "cuisine": [
+        "Bengali",
+        "Multi-cuisine"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 99434 44327",
+      "hours": "7:00 AM - 10:30 PM",
+      "popular_items": [
+        "Butter Naan with Chicken Butter Masala",
+        "Bengali Dishes",
+        "Fish Items"
+      ],
+      "menu": []
+    },
+    {
+      "id": 32,
+      "name": "Zufruita Multi Cuisine",
+      "area": "Near CMC",
+      "address": "41 Arcot Rd, Kagithapatarai, Vellore, Tamil Nadu",
+      "latitude": 12.92628,
+      "longitude": 79.1408,
+      "google_rating": 4.0,
+      "rating_count": 1047,
+      "cuisine": [
+        "Arabian",
+        "North Indian",
+        "Chinese"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 97906 07351",
+      "hours": "12:30 - 10:30 PM",
+      "popular_items": [
+        "Chicken Dynamite",
+        "Kunafa Chicken Shots",
+        "Shawarma Rolls",
+        "Afghani Chicken Tikka"
+      ],
+      "menu": []
+    },
+    {
+      "id": 33,
+      "name": "Al Sultan Restaurant & Grills",
+      "area": "Near CMC Eye Hospital / Kosapet",
+      "address": "AKS Complex, Arni Rd, Kosapet, Vellore, Tamil Nadu",
+      "latitude": 12.91362,
+      "longitude": 79.133,
+      "google_rating": 4.8,
+      "rating_count": 1513,
+      "cuisine": [
+        "Arabian",
+        "Mandi",
+        "Grills"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 73395 12905",
+      "hours": "11:30 AM - 11:00 PM",
+      "popular_items": [
+        "Shawya Mandi",
+        "Alfaham with Mandi Rice",
+        "Grill Chicken",
+        "Complimentary Chicken Soup"
+      ],
+      "menu": []
+    },
+    {
+      "id": 34,
+      "name": "Amma Restaurant",
+      "area": "Old Bus Stand",
+      "address": "Mandi St, near Old Bus Stand, Balaji Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.92281,
+      "longitude": 79.13264,
+      "google_rating": 4.0,
+      "rating_count": 2733,
+      "cuisine": [
+        "Biryani",
+        "South Indian"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 99946 32071",
+      "hours": "Lunch & Dinner",
+      "popular_items": [
+        "Mutton Biryani (approx Rs.200/plate)",
+        "Chicken Biryani",
+        "Brinjal Side"
+      ],
+      "menu": []
+    },
+    {
+      "id": 35,
+      "name": "Yummy Eat's",
+      "area": "Velapadi",
+      "address": "Velapadi, Vellore, Vellore, Tamil Nadu",
+      "latitude": 12.90573,
+      "longitude": 79.1359,
+      "google_rating": 4.9,
+      "rating_count": 25,
+      "cuisine": [
+        "Fast Food",
+        "Pizza",
+        "Burgers"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 81241 80837",
+      "hours": "10:15 AM - 11:00 PM",
+      "popular_items": [
+        "Chicken Pizza",
+        "Burger",
+        "French Fries"
+      ],
+      "menu": []
+    },
+    {
+      "id": 36,
+      "name": "Darling Aaranya Rooftop",
+      "area": "Kosapet / Old Bus Stand area",
+      "address": "11/8 Anna Salai, Kosapet, Vellore, Tamil Nadu",
+      "latitude": 12.90775,
+      "longitude": 79.13206,
+      "google_rating": 4.5,
+      "rating_count": 82,
+      "cuisine": [
+        "Multi-cuisine",
+        "Rooftop"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.600-1200 for two",
+      "phone": "+91 93447 31214",
+      "hours": "11:00 AM - 11:00 PM",
+      "popular_items": [
+        "Afghani Chicken",
+        "Mutton Biryani",
+        "Chicken Drumsticks",
+        "Paneer Tikka"
+      ],
+      "menu": []
+    },
+    {
+      "id": 37,
+      "name": "Darling Akshaya Restaurant",
+      "area": "Kosapet / Old Bus Stand area",
+      "address": "11/8 Anna Salai, Kosapet (Darling Residency), Vellore, Tamil Nadu",
+      "latitude": 12.90784,
+      "longitude": 79.132,
+      "google_rating": 4.8,
+      "rating_count": 504,
+      "cuisine": [
+        "South Indian",
+        "North Indian",
+        "Veg & Non-Veg"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 416 221 3001",
+      "hours": "8:00 AM - 10:00 PM",
+      "popular_items": [
+        "Mini Tiffin",
+        "Puri",
+        "South Indian Thali",
+        "Gobi Manchurian",
+        "Kadai Paneer"
+      ],
+      "menu": []
+    },
+    {
+      "id": 38,
+      "name": "Darling Aradhana Veg",
+      "area": "Kosapet / Old Bus Stand area",
+      "address": "11/8 Anna Salai, Kosapet, Vellore, Tamil Nadu",
+      "latitude": 12.90781,
+      "longitude": 79.13209,
+      "google_rating": 4.8,
+      "rating_count": 285,
+      "cuisine": [
+        "Vegetarian",
+        "South Indian"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 416 221 3001",
+      "hours": "8:00 AM - 10:00 PM",
+      "popular_items": [
+        "Crispy Dosa",
+        "Filter Coffee",
+        "Tiffin Items"
+      ],
+      "menu": []
+    },
+    {
+      "id": 39,
+      "name": "Saleem Bhai Parotta Kada",
+      "area": "Kaspa / Old Town",
+      "address": "Ibrahim Sahib St, Kaspa, Vellore, Tamil Nadu",
+      "latitude": 12.90622,
+      "longitude": 79.1271,
+      "google_rating": 3.4,
+      "rating_count": 14,
+      "cuisine": [
+        "Parotta",
+        "Street Food"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 88831 17111",
+      "hours": "Evening onwards",
+      "popular_items": [
+        "Nool Parotta with Salna",
+        "Thailand Parotta"
+      ],
+      "menu": []
+    },
+    {
+      "id": 40,
+      "name": "Merry Berry",
+      "area": "Krishna Nagar",
+      "address": "Officer's Lane, Krishna Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.90171,
+      "longitude": 79.13136,
+      "google_rating": 4.6,
+      "rating_count": 78,
+      "cuisine": [
+        "Desserts",
+        "Ice Cream",
+        "Fast Food"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 81488 87835",
+      "hours": "11:00 AM - 11:00 PM",
+      "popular_items": [
+        "Ice Creams",
+        "Desserts",
+        "Peri Peri Fries"
+      ],
+      "menu": []
+    },
+    {
+      "id": 41,
+      "name": "Black Bird Cafe & Restaurant",
+      "area": "Krishna Nagar",
+      "address": "Sasthri Nagar, Krishna Nagar, Vellore, Tamil Nadu",
+      "latitude": 12.90184,
+      "longitude": 79.13413,
+      "google_rating": 4.6,
+      "rating_count": 332,
+      "cuisine": [
+        "Fried Chicken",
+        "Cafe",
+        "Veg & Non-Veg"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 97892 90974",
+      "hours": "10:00 AM - 9:00 PM",
+      "popular_items": [
+        "Crispy Fried Chicken",
+        "Chicken Burger",
+        "Iced Coffee",
+        "Chips"
+      ],
+      "menu": []
+    },
+    {
+      "id": 42,
+      "name": "Shills",
+      "area": "Krishna Nagar",
+      "address": "Post Office Rd, next to Venus Theatre, Vellore, Tamil Nadu",
+      "latitude": 12.90216,
+      "longitude": 79.13058,
+      "google_rating": 4.0,
+      "rating_count": 368,
+      "cuisine": [
+        "Shawarma",
+        "Chinese",
+        "Fast Food"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 96773 42115",
+      "hours": "11:00 AM - 11:00 PM",
+      "popular_items": [
+        "Mexican Shawarma Plate (Rs.200)",
+        "Moru Moru Roll",
+        "Prawn Rice",
+        "Schezwan Egg Rice"
+      ],
+      "menu": []
+    },
+    {
+      "id": 43,
+      "name": "New Rusi Hotel",
+      "area": "Krishna Nagar / Thorapadi",
+      "address": "Rathnam Complex, Thorapadi Rd, Vellore, Tamil Nadu",
+      "latitude": 12.89537,
+      "longitude": 79.12821,
+      "google_rating": 4.0,
+      "rating_count": 1443,
+      "cuisine": [
+        "South Indian",
+        "Breakfast"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": None,
+      "hours": "7:00 AM - 10:30 PM",
+      "popular_items": [
+        "Breakfast Tiffin",
+        "Lunch Meals",
+        "Dinner Items"
+      ],
+      "menu": []
+    },
+    {
+      "id": 44,
+      "name": "Maddy's Kitchen",
+      "area": "RV Nagar / DKM College Rd",
+      "address": "30 DKM College Rd, Sainathapuram, Vellore, Tamil Nadu",
+      "latitude": 12.89932,
+      "longitude": 79.138,
+      "google_rating": 4.3,
+      "rating_count": 21,
+      "cuisine": [
+        "Fried Chicken",
+        "Burgers",
+        "Shakes"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 74180 82629",
+      "hours": "12:00 - 10:00 PM",
+      "popular_items": [
+        "Chicken Wings",
+        "Chicken Legs",
+        "Wraps",
+        "Milkshakes"
+      ],
+      "menu": []
+    },
+    {
+      "id": 45,
+      "name": "Kailash Parbat",
+      "area": "Sathuvachari (Tollgate side)",
+      "address": "Arcot Rd, TNHB, Sathuvachari, Vellore, Tamil Nadu",
+      "latitude": 12.93787,
+      "longitude": 79.16535,
+      "google_rating": 4.7,
+      "rating_count": 5456,
+      "cuisine": [
+        "North Indian",
+        "Chaat",
+        "Vegetarian"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.600-1200 for two",
+      "phone": "+91 74491 12244",
+      "hours": "11:00 AM - 11:00 PM",
+      "popular_items": [
+        "Pani Puri",
+        "Chinese Bhel",
+        "Pav Bhaji",
+        "Paneer Tikka Sizzler",
+        "Bombay Cutting Chai"
+      ],
+      "menu": []
+    },
+    {
+      "id": 46,
+      "name": "PNS Nakshatra - Vrindavan",
+      "area": "Sathuvachari (Highway)",
+      "address": "Bengaluru-Chennai Hwy, Rangapuram, Vellore, Tamil Nadu",
+      "latitude": 12.94086,
+      "longitude": 79.17764,
+      "google_rating": 4.7,
+      "rating_count": 1118,
+      "cuisine": [
+        "Vegetarian",
+        "South Indian",
+        "North Indian"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 75984 98603",
+      "hours": "7:00 AM - 11:00 PM",
+      "popular_items": [
+        "Veg Buffet",
+        "North Indian Combo Meal",
+        "Sunday South Indian Buffet"
+      ],
+      "menu": []
+    },
+    {
+      "id": 47,
+      "name": "PNS Nakshatra - Cloud Nine Rooftop",
+      "area": "Sathuvachari (Highway)",
+      "address": "Bengaluru-Chennai Hwy, Rangapuram, Vellore, Tamil Nadu",
+      "latitude": 12.94086,
+      "longitude": 79.17767,
+      "google_rating": 4.7,
+      "rating_count": 1048,
+      "cuisine": [
+        "Multi-cuisine",
+        "Rooftop",
+        "Vegetarian"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 75984 98605",
+      "hours": "7:00 AM - 11:00 PM",
+      "popular_items": [
+        "Rooftop Dining",
+        "North Indian Dishes",
+        "Birthday Decorations"
+      ],
+      "menu": []
+    },
+    {
+      "id": 48,
+      "name": "Little Pirate",
+      "area": "Sathuvachari Phase 1",
+      "address": "2nd St, Thiru Vi Ka Nagar, Sathuvachari, Vellore, Tamil Nadu",
+      "latitude": 12.93634,
+      "longitude": 79.1643,
+      "google_rating": 4.7,
+      "rating_count": 360,
+      "cuisine": [
+        "Burgers",
+        "Shawarma",
+        "BBQ"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 96264 66222",
+      "hours": "12:00 - 10:30 PM",
+      "popular_items": [
+        "Bahubali Burger (shareable by 6)",
+        "Mexican Shawarma",
+        "Alfaham Chicken"
+      ],
+      "menu": []
+    },
+    {
+      "id": 49,
+      "name": "Anantam Pure Veg",
+      "area": "Sathuvachari Phase 1",
+      "address": "Shanthi Arcade, 3rd Main Rd, Sathuvachari, Vellore, Tamil Nadu",
+      "latitude": 12.93629,
+      "longitude": 79.16138,
+      "google_rating": 4.3,
+      "rating_count": 417,
+      "cuisine": [
+        "Vegetarian",
+        "South Indian",
+        "Tiffin"
+      ],
+      "pure_veg": True,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 90438 84445",
+      "hours": "7:00 AM - 10:30 PM",
+      "popular_items": [
+        "Ghee Podi Idli",
+        "Medu Vada",
+        "Hot Idlys",
+        "Filter Coffee"
+      ],
+      "menu": []
+    },
+    {
+      "id": 50,
+      "name": "Domino's Pizza - Sathuvachari",
+      "area": "Sathuvachari Phase 1",
+      "address": "South Service Rd, Vallalar St, Vellore, Tamil Nadu",
+      "latitude": 12.938,
+      "longitude": 79.16584,
+      "google_rating": 3.7,
+      "rating_count": 197,
+      "cuisine": [
+        "Pizza",
+        "Fast Food"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 1800 208 1234",
+      "hours": "10:55 AM - 2:55 AM",
+      "popular_items": [
+        "Chicken Dominator Pizza",
+        "Pepper BBQ Chicken Pizza",
+        "Chicken Popcorn"
+      ],
+      "menu": []
+    },
+    {
+      "id": 51,
+      "name": "Best Fast Food",
+      "area": "Sathuvachari Phase 2 (RTO Rd)",
+      "address": "531 RTO Office Rd, Sathuvachari, Vellore, Tamil Nadu",
+      "latitude": 12.93391,
+      "longitude": 79.15637,
+      "google_rating": 4.1,
+      "rating_count": 15,
+      "cuisine": [
+        "Fast Food",
+        "Non-Veg Starters"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 90036 48580",
+      "hours": "9:00 AM - 10:30 PM",
+      "popular_items": [
+        "Chicken/Mutton Pakoda",
+        "Fish Tava Fry",
+        "Chicken Roll",
+        "Fried Rice"
+      ],
+      "menu": []
+    },
+    {
+      "id": 52,
+      "name": "Meat and Eat - Sathuvachari",
+      "area": "Sathuvachari",
+      "address": "Eswaran Koil St, Arcot Rd, Vellore, Tamil Nadu",
+      "latitude": 12.93506,
+      "longitude": 79.15253,
+      "google_rating": 3.9,
+      "rating_count": 128,
+      "cuisine": [
+        "Burgers",
+        "Fried Chicken"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Rs.300-600 for two",
+      "phone": "+91 416 299 9287",
+      "hours": "11:00 AM - 11:00 PM",
+      "popular_items": [
+        "Classic Chicken Burger Combo",
+        "Fried Chicken Bucket",
+        "Green Apple Mojito"
+      ],
+      "menu": []
+    },
+    {
+      "id": 53,
+      "name": "Ammachi Restaurant",
+      "area": "Sathuvachari Phase 2 (RTO Rd)",
+      "address": "654/A RTO Office Rd, Sathuvachari, Vellore, Tamil Nadu",
+      "latitude": 12.9344,
+      "longitude": 79.15704,
+      "google_rating": 4.4,
+      "rating_count": 92,
+      "cuisine": [
+        "Seafood",
+        "Non-Veg Meals",
+        "Parotta"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": None,
+      "hours": "11:30 AM - 10:30 PM (Sun closed)",
+      "popular_items": [
+        "Kadai Soru",
+        "Fried Fish",
+        "Non-Veg Meals",
+        "Madurai-style Parotta"
+      ],
+      "menu": []
+    },
+    {
+      "id": 54,
+      "name": "Middle East Restaurant",
+      "area": "Sathuvachari Phase 2",
+      "address": "79/6 Arcot Rd, Sathuvachari, Vellore, Tamil Nadu",
+      "latitude": 12.93558,
+      "longitude": 79.1561,
+      "google_rating": 4.6,
+      "rating_count": 32,
+      "cuisine": [
+        "Arabian",
+        "Biryani"
+      ],
+      "pure_veg": False,
+      "price_for_two_approx": "Under Rs.200 for two",
+      "phone": "+91 86809 70557",
+      "hours": "11:00 AM - 11:30 PM",
+      "popular_items": [
+        "Hyderabadi Dum Biryani",
+        "Non-Veg Dishes"
+      ],
+      "menu": []
+    }
+  ]
+}
